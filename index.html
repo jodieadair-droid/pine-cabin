@@ -39,7 +39,7 @@ model-viewer[ar-tracking="not-tracking"] #ar-prompt{display:block}
     <div class="sizes" role="group" aria-label="Cabin size" id="sizes"></div>
   </header>
   <model-viewer id="mv" src="cabin_ar_12x24.glb" alt="Pine cabin with covered front porch"
-    ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" ar-placement="floor"
+    ar ar-modes="webxr" ar-scale="fixed" ar-placement="floor"
     camera-controls touch-action="pan-y" auto-rotate shadow-intensity="1" exposure="1.05"
     camera-orbit="35deg 72deg auto">
     <button slot="ar-button" hidden></button>
@@ -76,7 +76,7 @@ model-viewer[ar-tracking="not-tracking"] #ar-prompt{display:block}
   mv.addEventListener('error', () => { status.textContent = 'The model did not load. Check the connection and reload.'; });
   go.addEventListener('click', () => mv.activateAR());
   mv.addEventListener('ar-status', e => {
-    if (e.detail.status === 'failed') status.textContent = 'AR could not start. Make sure Google Play Services for AR is installed and up to date.';
+    if (e.detail.status === 'failed') status.textContent = 'AR could not start. If Chrome asked about a "3D map" and you chose Never allow, tap the icon left of the web address, open Permissions, and allow it.';
     else status.textContent = '';
   });
 }
