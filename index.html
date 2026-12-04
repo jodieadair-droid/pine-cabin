@@ -14,7 +14,7 @@
 :root{--bg:#f4f1ea;--ink:#1d2a22;--green:#2f5d3a;--line:#d8d2c4}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,sans-serif}
-main{display:grid;grid-template-rows:auto 1fr auto;height:100dvh}
+main{display:grid;grid-template-rows:auto minmax(260px,1fr) auto;min-height:100dvh}
 header{padding:14px 16px 8px}
 h1{font-size:22px;line-height:1.1;margin:0 0 10px}
 .sizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
